@@ -784,3 +784,11 @@ em{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.0
 @media(max-width:1080px){.sc-hero,.sc-caps,.case-body,.process-band,.brief-layout,.case-hero{grid-template-columns:1fr}.sc-hero__aside{grid-template-columns:repeat(3,minmax(0,1fr))}.case-aside,.brief-summary,.sc-caps__intro{position:static}.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cap-row{grid-template-columns:44px minmax(0,1fr) minmax(0,.9fr)}.cap-row__meta{grid-column:2/-1;display:flex;gap:16px;text-align:left}.engagement-note{grid-template-columns:1fr;gap:16px}}
 @media(max-width:860px){.sc-hero__aside{grid-template-columns:1fr}.team-grid{grid-template-columns:1fr}.cap-row{grid-template-columns:1fr;gap:10px}.cap-row__num{padding-top:0}.cap-row__meta{grid-column:auto}.case-grid{grid-template-columns:1fr}.manifesto-grid,.studio-ledger{grid-template-columns:1fr}.ledger-col--lime{grid-column:auto}}
 @media(max-width:720px){.sc-work .work-row{grid-template-columns:28px minmax(0,1fr) 20px;gap:6px 10px;padding:16px 4px}.sc-work .work-row__title{grid-column:2/4;font-size:1.55rem;line-height:1.05}.sc-work .work-row__meta{grid-column:2/3;font-size:.58rem}.sc-work .work-row__num{grid-row:1/3;align-self:start;padding-top:4px}.sc-work .work-row__arrow{grid-column:3;grid-row:1/3;align-self:center}.sc-work .work-row__year,.sc-work .work-row__thumb{display:none}}
+
+/* Layout alignment pass: shared content grid */
+.sc-hero,.sc-work,.sc-caps,.sc-clients,.index-head,.work-catalogue,.case-hero,.case-body,.cap-ledger,.engagement-note,.manifesto-grid,.team-section,.studio-ledger,.brief-layout,.brief-result{max-width:1320px;margin-left:auto;margin-right:auto;padding-left:32px;padding-right:32px}
+.site-header,.site-footer,.sc-quote,.sc-cta,.process-band{padding-left:max(32px,calc((100vw - 1256px) / 2));padding-right:max(32px,calc((100vw - 1256px) / 2))}
+@media(max-width:720px){
+.sc-hero,.sc-work,.sc-caps,.sc-clients,.index-head,.work-catalogue,.case-hero,.case-body,.cap-ledger,.engagement-note,.manifesto-grid,.team-section,.studio-ledger,.brief-layout,.brief-result{padding-left:20px;padding-right:20px}
+.site-header,.site-footer,.sc-quote,.sc-cta,.process-band{padding-left:20px;padding-right:20px}
+}
