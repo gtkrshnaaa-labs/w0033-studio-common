@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Start a Brief | Studio Common</title>
+    <meta name="description" content="Build a branding project brief with services, investment range, timeline, and contact details." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#11110f" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-brief" data-page="brief">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">SC</span>
+    <span class="brand-text"><span class="brand-name">Studio Common</span><span class="brand-sub">Independent brand strategy and design</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link" href="pages/work.html">Work</a><a class="nav-link" href="pages/services.html">Services</a><a class="nav-link" href="pages/studio.html">Studio</a><a class="nav-link is-active" href="pages/brief.html" aria-current="page">Brief</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/brief.html">Start a brief</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="index-head index-head--brief">
+    <p class="mono-label">Brief builder / Two minutes</p>
+    <h1>Give us the shape of the problem.</h1>
+    <p>Pick a starting point, choose the services you think you need, and set a rough investment range. Nothing is binding; we will reply with a recommended structure.</p>
+  </header>
+  <section class="brief-layout" aria-label="Project brief builder">
+    <form class="brief-form" id="brief-form" novalidate>
+      <fieldset class="brief-block">
+        <legend><span class="mono-label">01</span> What kind of project is it?</legend>
+        <div class="type-grid"><label class="type-option"><input type="radio" name="project-type" value="New brand" checked /><span>New brand</span></label><label class="type-option"><input type="radio" name="project-type" value="Rebrand" /><span>Rebrand</span></label><label class="type-option"><input type="radio" name="project-type" value="Packaging programme" /><span>Packaging programme</span></label><label class="type-option"><input type="radio" name="project-type" value="Campaign or launch" /><span>Campaign or launch</span></label></div>
+      </fieldset>
+      <fieldset class="brief-block">
+        <legend><span class="mono-label">02</span> Which services are in scope?</legend>
+        <p class="field-hint" id="services-hint">Choose at least one. We can refine the mix later.</p>
+        <div class="service-grid"><label class="service-option"><input type="checkbox" name="services" value="Strategy" data-detail="Positioning, naming, audience work" /><span><strong>Strategy</strong><em>Positioning, naming, audience work</em></span></label><label class="service-option"><input type="checkbox" name="services" value="Identity" data-detail="Wordmark, type, colour, guidelines" /><span><strong>Identity</strong><em>Wordmark, type, colour, guidelines</em></span></label><label class="service-option"><input type="checkbox" name="services" value="Packaging" data-detail="Labels, cartons, print artwork" /><span><strong>Packaging</strong><em>Labels, cartons, print artwork</em></span></label><label class="service-option"><input type="checkbox" name="services" value="Digital" data-detail="Website, product, design system" /><span><strong>Digital</strong><em>Website, product, design system</em></span></label><label class="service-option"><input type="checkbox" name="services" value="Art direction" data-detail="Photography, illustration, campaign look" /><span><strong>Art direction</strong><em>Photography, illustration, campaign look</em></span></label><label class="service-option"><input type="checkbox" name="services" value="Voice" data-detail="Tone, copy, launch messaging" /><span><strong>Voice</strong><em>Tone, copy, launch messaging</em></span></label></div>
+      </fieldset>
+      <div class="brief-block brief-two">
+        <div class="range-field">
+          <label for="budget"><span class="mono-label">03</span> Indicative investment</label>
+          <div class="range-row"><input id="budget" name="budget" type="range" min="10" max="80" step="5" value="25" /><output id="budget-output" for="budget">$25k</output></div>
+          <p class="field-hint">A rough working budget helps us scope honestly. Minimum engagement is $10k.</p>
+        </div>
+        <div class="select-field">
+          <label for="timeline"><span class="mono-label">04</span> Ideal timeline</label>
+          <div class="select-wrap"><select id="timeline" name="timeline"><option value="6-8 weeks">6-8 weeks - One focused sprint</option><option value="8-12 weeks">8-12 weeks - Standard engagement</option><option value="12-16 weeks">12-16 weeks - Multi-workstream project</option><option value="Flexible">Flexible - Still exploring timing</option></select></div>
+        </div>
+      </div>
+      <fieldset class="brief-block">
+        <legend><span class="mono-label">05</span> Who should we reply to?</legend>
+        <div class="form-row"><div class="form-field"><label for="brief-name">Your name</label><input id="brief-name" name="name" type="text" autocomplete="name" required /></div><div class="form-field"><label for="brief-email">Work email</label><input id="brief-email" name="email" type="email" autocomplete="email" required /></div></div>
+        <div class="form-field"><label for="brief-company">Company or project name <span class="optional">optional</span></label><input id="brief-company" name="company" type="text" autocomplete="organization" /></div>
+        <div class="form-field"><label for="brief-notes">Anything else we should know? <span class="optional">optional</span></label><textarea id="brief-notes" name="notes" rows="3"></textarea></div>
+      </fieldset>
+    </form>
+    <aside class="brief-summary" aria-label="Brief summary">
+      <p class="mono-label">Your brief so far</p>
+      <h2 id="summary-project">New brand</h2>
+      <dl class="summary-list">
+        <div><dt>Services</dt><dd id="summary-services">None selected yet</dd></div>
+        <div><dt>Investment</dt><dd id="summary-budget">$25k</dd></div>
+        <div><dt>Timeline</dt><dd id="summary-timeline">6-8 weeks - One focused sprint</dd></div>
+        <div><dt>Contact</dt><dd id="summary-contact">Not added yet</dd></div>
+      </dl>
+      <button type="submit" form="brief-form" class="btn btn--lime btn--full">Send project brief</button>
+      <p class="form-status" id="brief-status" role="status" aria-live="polite">We reply to every complete brief within two working days.</p>
+    </aside>
+  </section>
+  <section class="brief-result" id="brief-result" hidden aria-labelledby="result-title"></section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Studio Common</p>
+      <p class="footer-note">An independent branding studio working on strategy, identity, packaging, and digital with ambitious teams.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/work.html">Work</a><a href="pages/services.html">Services</a><a href="pages/studio.html">Studio</a><a href="pages/brief.html">Brief</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Studio Common Branding Agency</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
