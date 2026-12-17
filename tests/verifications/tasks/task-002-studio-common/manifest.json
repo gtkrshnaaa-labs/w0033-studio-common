@@ -31,16 +31,16 @@
     "title": "Studio Common Branding Agency complete site from PRD",
     "summary": "Design stock branding agency site with case studies, capability notes, studio profile, and an interactive project brief builder.",
     "status": "verified",
-    "revision": 1,
+    "revision": 2,
     "created_at": "2026-12-17T07:40:24.056722Z",
-    "sealed_at": "2026-12-17T07:40:24.056722Z"
+    "sealed_at": "2026-12-17T11:41:05.933383Z"
   },
   "project": {
     "name": "Studio Common Branding Agency",
     "path": "w0033-studio-common",
     "branch": "devv",
-    "commit": "a36d665770e4099f0826981d4344d4a323460e0c",
-    "task_file": "tasks/002-implement-bespoke-service-site.md"
+    "commit": "faa0c3e91b01acadeb6ae4ca9a568eb6a46df278",
+    "task_file": "tasks/003-professional-design-audit.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -80,7 +80,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -94,13 +94,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "355fc5aeff1aaed6a172f30974f56cfcd5d04a0f1e2aa1f7cb8083083421c1b5",
-      "bytes": 357650
+      "sha256": "2d5bb853e210f83ac25b72577984fd2fb3152c14504d372cf9b97a9ff48dda9f",
+      "bytes": 270479
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -114,13 +114,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8735dfac2820ac90a1b0878c9ec07c2c9db0ba6d0fe1acfb011c1d9c5bb3789e",
-      "bytes": 219710
+      "sha256": "b7410571f9319e7358f581b520a5f4bd651d2510ea831bd542b1655dfb6485eb",
+      "bytes": 193615
     },
     {
       "id": "work-desktop",
       "file": "03-work-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-work-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-work-desktop.jpg",
       "state": "desktop",
       "page": "/pages/work.html",
       "feature": "work index",
@@ -134,13 +134,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "521f60f0658b90026b39c68fc2c58be39447e4d4a6d9550d212c035cee3f6a2b",
-      "bytes": 224793
+      "sha256": "50634d3e2c98ba98e5ee94d01359190b0eea07dc6b2a3d313c37886206ca0a0c",
+      "bytes": 201272
     },
     {
       "id": "work-filtered",
       "file": "04-work-filtered.jpg",
-      "relativePath": "screenshots/run-001/04-work-filtered.jpg",
+      "relativePath": "screenshots/run-002/04-work-filtered.jpg",
       "state": "packaging filter",
       "page": "/pages/work.html",
       "feature": "discipline filter",
@@ -154,13 +154,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "06f1e160588f512de7a4bc8caa7b3b8fbbbacb6674d41f03275e358e691b251d",
-      "bytes": 178001
+      "sha256": "5f0ad4e51edd666857ce67f92884a6a4114fd1869ca4996f37cbdbc809a00bb7",
+      "bytes": 159037
     },
     {
       "id": "case-desktop",
       "file": "05-case-desktop.jpg",
-      "relativePath": "screenshots/run-001/05-case-desktop.jpg",
+      "relativePath": "screenshots/run-002/05-case-desktop.jpg",
       "state": "desktop",
       "page": "/pages/work/marrow-and-rind.html",
       "feature": "case study",
@@ -174,13 +174,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9835e9e9498cf40347b9d8c13074b4042535d0884f6616cdf1257d76459e4dbf",
-      "bytes": 201686
+      "sha256": "62245b01d9f656b7fad08847f502de7c256ddc8a35ffdb733c3868f8a78bfbd1",
+      "bytes": 179201
     },
     {
       "id": "services-desktop",
       "file": "06-services-desktop.jpg",
-      "relativePath": "screenshots/run-001/06-services-desktop.jpg",
+      "relativePath": "screenshots/run-002/06-services-desktop.jpg",
       "state": "desktop",
       "page": "/pages/services.html",
       "feature": "capabilities",
@@ -194,13 +194,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5b52e31d09cf020e9ed13e7449ea7dc4ca19d98f3625a931050331754ff89001",
-      "bytes": 277083
+      "sha256": "8b85f0d1546af78fc9d5f2f83757335e54849f2f39dea226fa14257c888c27ca",
+      "bytes": 240611
     },
     {
       "id": "studio-desktop",
       "file": "07-studio-desktop.jpg",
-      "relativePath": "screenshots/run-001/07-studio-desktop.jpg",
+      "relativePath": "screenshots/run-002/07-studio-desktop.jpg",
       "state": "desktop",
       "page": "/pages/studio.html",
       "feature": "studio profile",
@@ -214,13 +214,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "517c5827bc5a19f25e17e38bab1783fa2bfe41933516d2a167968ef34a3074a2",
-      "bytes": 203268
+      "sha256": "40ce3a94766be74123f55d195431549c64f0be84ad565a2bb82b5ae87f943a67",
+      "bytes": 183220
     },
     {
       "id": "brief-desktop",
       "file": "08-brief-desktop.jpg",
-      "relativePath": "screenshots/run-001/08-brief-desktop.jpg",
+      "relativePath": "screenshots/run-002/08-brief-desktop.jpg",
       "state": "desktop",
       "page": "/pages/brief.html",
       "feature": "brief builder",
@@ -234,13 +234,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7448304bc645071417d12b83d873661968a35847d27039aeba3b16c197dac537",
-      "bytes": 169618
+      "sha256": "4e96f590ec54242cc8b2a8cd7ffb3e06e570cb9724a90c2d80eddad1e519ffba",
+      "bytes": 147945
     },
     {
       "id": "brief-configured",
       "file": "09-brief-configured.jpg",
-      "relativePath": "screenshots/run-001/09-brief-configured.jpg",
+      "relativePath": "screenshots/run-002/09-brief-configured.jpg",
       "state": "brief configured",
       "page": "/pages/brief.html",
       "feature": "brief summary",
@@ -254,13 +254,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f830d95ad1d2319d0d1790562b864263728e247196dcae3c59bfd8595b67aff1",
-      "bytes": 170663
+      "sha256": "91fce0e1e5f351284483dd736a84852e962f1aeeb02bd43746114e86fbf5d90e",
+      "bytes": 148773
     },
     {
       "id": "brief-confirmed",
       "file": "10-brief-confirmed.jpg",
-      "relativePath": "screenshots/run-001/10-brief-confirmed.jpg",
+      "relativePath": "screenshots/run-002/10-brief-confirmed.jpg",
       "state": "brief confirmed",
       "page": "/pages/brief.html",
       "feature": "brief confirmation",
@@ -274,13 +274,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ff69065c9170c62aed170768014030035853243f584aa20869643ee21c7c92e7",
-      "bytes": 208316
+      "sha256": "305cda85d4d578f842012e4cf15d764b6085577ff2518f9992fbf0155424db13",
+      "bytes": 181688
     },
     {
       "id": "work-mobile",
       "file": "11-work-mobile.jpg",
-      "relativePath": "screenshots/run-001/11-work-mobile.jpg",
+      "relativePath": "screenshots/run-002/11-work-mobile.jpg",
       "state": "mobile",
       "page": "/pages/work.html",
       "feature": "work index mobile",
@@ -294,20 +294,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b7413008ad8bdae187dfefeb0059735460a6be204ed16d7f7190164ecaa07579",
-      "bytes": 180380
+      "sha256": "d164943cf67371cbdbb626f6464036ea020281d46092b308e2a6d4522c5d0a53",
+      "bytes": 153899
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-17T07:40:24.056722Z",
-    "markdownSha256": "d6fbae20d1a67078d9f5c784dcb8aa5c84bc0803aae67a656eb41ff47f8acd22",
-    "pdfSha256": "346c220039b2589d380ed8e72e5e77528141082fdf4700bd65820e3b1dd73b82",
-    "seal": "f2bf5876fa4842b6ad12933e1ab97048c6bf9f31fc91d59b69e742d983bc3e41"
+    "runAt": "2026-12-17T11:41:05.933383Z",
+    "markdownSha256": "1fd50627e36d3ce3e9a3c5ec3e9eeb099124154fbf88d43fc9998e766f3bcc61",
+    "pdfSha256": "c25e6edf9d49b8b8c4524c937701a72dc20c7db4ecb86533b963aa7e8e43e495",
+    "seal": "374dab82a6ba964dbc835d12c843336f772ccd5ed48852464b500b61fdd4adda"
   },
   "summary": {
     "total": 11,
@@ -326,11 +326,19 @@
       "runId": "run-001",
       "date": "2026-12-17T07:40:24.056722Z",
       "summary": "Initial sealed verification package with 11 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-17T11:41:05.933383Z",
+      "summary": "Revision 2 replaces cartoon-like motifs with a professional, photography-ready visual system and recaptures 11 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "f2bf5876fa4842b6ad12933e1ab97048c6bf9f31fc91d59b69e742d983bc3e41",
+    "digest": "374dab82a6ba964dbc835d12c843336f772ccd5ed48852464b500b61fdd4adda",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

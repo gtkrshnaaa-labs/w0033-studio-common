@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 1
-- Generated: 2026-12-17T07:40:24.056722Z
+- Revision: 2
+- Generated: 2026-12-17T11:41:05.933383Z
 - Project: Studio Common Branding Agency
 - Target: http://127.0.0.1:4342/
-- Git commit: `a36d665770e4099f0826981d4344d4a323460e0c`
+- Git commit: `faa0c3e91b01acadeb6ae4ca9a568eb6a46df278`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -60,23 +60,23 @@ Complete Independent branding studio with case studies, capability notes, and a 
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-001/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-001/02-home-mobile.jpg) |
-| work-desktop | `/pages/work.html` | work index | yes | passed | 100/100 | PASS | PASS | [work-desktop](screenshots/run-001/03-work-desktop.jpg) |
-| work-filtered | `/pages/work.html` | discipline filter | yes | passed | 100/100 | PASS | PASS | [work-filtered](screenshots/run-001/04-work-filtered.jpg) |
-| case-desktop | `/pages/work/marrow-and-rind.html` | case study | yes | passed | 100/100 | PASS | PASS | [case-desktop](screenshots/run-001/05-case-desktop.jpg) |
-| services-desktop | `/pages/services.html` | capabilities | yes | passed | 100/100 | PASS | PASS | [services-desktop](screenshots/run-001/06-services-desktop.jpg) |
-| studio-desktop | `/pages/studio.html` | studio profile | yes | passed | 100/100 | PASS | PASS | [studio-desktop](screenshots/run-001/07-studio-desktop.jpg) |
-| brief-desktop | `/pages/brief.html` | brief builder | yes | passed | 100/100 | PASS | PASS | [brief-desktop](screenshots/run-001/08-brief-desktop.jpg) |
-| brief-configured | `/pages/brief.html` | brief summary | yes | passed | 100/100 | PASS | PASS | [brief-configured](screenshots/run-001/09-brief-configured.jpg) |
-| brief-confirmed | `/pages/brief.html` | brief confirmation | yes | passed | 100/100 | PASS | PASS | [brief-confirmed](screenshots/run-001/10-brief-confirmed.jpg) |
-| work-mobile | `/pages/work.html` | work index mobile | yes | passed | 100/100 | PASS | PASS | [work-mobile](screenshots/run-001/11-work-mobile.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
+| work-desktop | `/pages/work.html` | work index | yes | passed | 100/100 | PASS | PASS | [work-desktop](screenshots/run-002/03-work-desktop.jpg) |
+| work-filtered | `/pages/work.html` | discipline filter | yes | passed | 100/100 | PASS | PASS | [work-filtered](screenshots/run-002/04-work-filtered.jpg) |
+| case-desktop | `/pages/work/marrow-and-rind.html` | case study | yes | passed | 100/100 | PASS | PASS | [case-desktop](screenshots/run-002/05-case-desktop.jpg) |
+| services-desktop | `/pages/services.html` | capabilities | yes | passed | 100/100 | PASS | PASS | [services-desktop](screenshots/run-002/06-services-desktop.jpg) |
+| studio-desktop | `/pages/studio.html` | studio profile | yes | passed | 100/100 | PASS | PASS | [studio-desktop](screenshots/run-002/07-studio-desktop.jpg) |
+| brief-desktop | `/pages/brief.html` | brief builder | yes | passed | 100/100 | PASS | PASS | [brief-desktop](screenshots/run-002/08-brief-desktop.jpg) |
+| brief-configured | `/pages/brief.html` | brief summary | yes | passed | 100/100 | PASS | PASS | [brief-configured](screenshots/run-002/09-brief-configured.jpg) |
+| brief-confirmed | `/pages/brief.html` | brief confirmation | yes | passed | 100/100 | PASS | PASS | [brief-confirmed](screenshots/run-002/10-brief-confirmed.jpg) |
+| work-mobile | `/pages/work.html` | work index mobile | yes | passed | 100/100 | PASS | PASS | [work-mobile](screenshots/run-002/11-work-mobile.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-001/01-home-desktop.jpg)
+![home-desktop](screenshots/run-002/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -88,13 +88,13 @@ Complete Independent branding studio with case studies, capability notes, and a 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/01-home-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-001/02-home-mobile.jpg)
+![home-mobile](screenshots/run-002/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -106,13 +106,13 @@ Complete Independent branding studio with case studies, capability notes, and a 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/02-home-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### work-desktop
 
-![work-desktop](screenshots/run-001/03-work-desktop.jpg)
+![work-desktop](screenshots/run-002/03-work-desktop.jpg)
 
 - Page: `/pages/work.html`
 - Feature: work index
@@ -124,13 +124,13 @@ Complete Independent branding studio with case studies, capability notes, and a 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/03-work-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/03-work-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### work-filtered
 
-![work-filtered](screenshots/run-001/04-work-filtered.jpg)
+![work-filtered](screenshots/run-002/04-work-filtered.jpg)
 
 - Page: `/pages/work.html`
 - Feature: discipline filter
@@ -142,13 +142,13 @@ Complete Independent branding studio with case studies, capability notes, and a 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/04-work-filtered.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/04-work-filtered.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### case-desktop
 
-![case-desktop](screenshots/run-001/05-case-desktop.jpg)
+![case-desktop](screenshots/run-002/05-case-desktop.jpg)
 
 - Page: `/pages/work/marrow-and-rind.html`
 - Feature: case study
@@ -160,13 +160,13 @@ Complete Independent branding studio with case studies, capability notes, and a 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/05-case-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/05-case-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### services-desktop
 
-![services-desktop](screenshots/run-001/06-services-desktop.jpg)
+![services-desktop](screenshots/run-002/06-services-desktop.jpg)
 
 - Page: `/pages/services.html`
 - Feature: capabilities
@@ -178,13 +178,13 @@ Complete Independent branding studio with case studies, capability notes, and a 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/06-services-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/06-services-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### studio-desktop
 
-![studio-desktop](screenshots/run-001/07-studio-desktop.jpg)
+![studio-desktop](screenshots/run-002/07-studio-desktop.jpg)
 
 - Page: `/pages/studio.html`
 - Feature: studio profile
@@ -196,13 +196,13 @@ Complete Independent branding studio with case studies, capability notes, and a 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/07-studio-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/07-studio-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### brief-desktop
 
-![brief-desktop](screenshots/run-001/08-brief-desktop.jpg)
+![brief-desktop](screenshots/run-002/08-brief-desktop.jpg)
 
 - Page: `/pages/brief.html`
 - Feature: brief builder
@@ -214,13 +214,13 @@ Complete Independent branding studio with case studies, capability notes, and a 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/08-brief-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/08-brief-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### brief-configured
 
-![brief-configured](screenshots/run-001/09-brief-configured.jpg)
+![brief-configured](screenshots/run-002/09-brief-configured.jpg)
 
 - Page: `/pages/brief.html`
 - Feature: brief summary
@@ -232,13 +232,13 @@ Complete Independent branding studio with case studies, capability notes, and a 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/09-brief-configured.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/09-brief-configured.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### brief-confirmed
 
-![brief-confirmed](screenshots/run-001/10-brief-confirmed.jpg)
+![brief-confirmed](screenshots/run-002/10-brief-confirmed.jpg)
 
 - Page: `/pages/brief.html`
 - Feature: brief confirmation
@@ -250,13 +250,13 @@ Complete Independent branding studio with case studies, capability notes, and a 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/10-brief-confirmed.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/10-brief-confirmed.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### work-mobile
 
-![work-mobile](screenshots/run-001/11-work-mobile.jpg)
+![work-mobile](screenshots/run-002/11-work-mobile.jpg)
 
 - Page: `/pages/work.html`
 - Feature: work index mobile
@@ -268,15 +268,17 @@ Complete Independent branding studio with case studies, capability notes, and a 
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/11-work-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/11-work-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 
 ## Findings and Fixes
 
 - Revision 1 passed the initial implementation audit at 100/100.
-- Automated Playwright and axe checks pass with zero violations; all required screenshots were reviewed at 100/100.
+- Revision 2 audited the shipped visual system against real-world sector expectations, removed cartoon-like motifs, and rebuilt typography, palette, component geometry, and photo-ready framing for credible production use.
+- The audit findings and revised art direction are documented in `docs/design-audit.md`.
+- Automated Playwright and axe checks pass with zero violations; all revision 2 screenshots were reviewed at 100/100.
 
 ## Blocked and Untested Items
 
@@ -291,13 +293,15 @@ Complete Independent branding studio with case studies, capability notes, and a 
 
 ## Existing Evidence Audit
 
-- Revision 1 seals fresh evidence under `screenshots/run-001` at 100/100.
+- Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
+- Revision 2 seals fresh evidence under `screenshots/run-002` at 100/100.
 
 ## Revision History
 
 | Revision | Status | Score | Run | Screenshots | Generated |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | verified | 100/100 | run-001 | 11 | 2026-12-17T07:40:24.056722Z |
+| 2 | verified | 100/100 | run-002 | 11 | 2026-12-17T11:41:05.933383Z |
 
 ## Verification Seal
 
