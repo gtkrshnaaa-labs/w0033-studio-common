@@ -1,0 +1,15 @@
+{
+  "schema": "verification-index/v1",
+  "project": "Studio Common Branding Agency",
+  "updated_at": "2026-12-17T07:40:25.302826Z",
+  "packages": [
+    {
+      "id": "task-002-studio-common",
+      "path": "tasks/task-002-studio-common",
+      "status": "verified",
+      "revision": 1,
+      "score": 100,
+      "seal": "f2bf5876fa4842b6ad12933e1ab97048c6bf9f31fc91d59b69e742d983bc3e41"
+    }
+  ]
+}
