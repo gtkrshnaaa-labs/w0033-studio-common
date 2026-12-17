@@ -8,7 +8,7 @@ The product requirements live in [docs/prd.md](docs/prd.md). The site renders di
 
 ## Design Direction
 
-Swiss editorial agency index with warm paper, black rules, electric cobalt, acid lime, Archivo 900, and Instrument Serif accents. A sharp, print-inspired agency index: oversized Archivo headlines, numbered work rows, black rules with zero rounded cards, mono annotations, cobalt and lime signal blocks, and an editorial serif for pull quotes. All visual styling lives in a single bespoke `src/styles/site.css`.
+Editorial agency with warm paper, ink black, ember accent, Archivo display, Instrument Serif italic, and IBM Plex Mono labels. A refined portfolio-led agency system with generous whitespace, hairline rules, soft ambient card shadows, understated 8px controls, and neutral image frames ready for real case photography. Clean index rows and editorial case studies replace the acid-lime poster treatment.
 
 ## Features
 

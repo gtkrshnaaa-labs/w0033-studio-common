@@ -5,7 +5,7 @@
 - Concept: Independent branding studio with case studies, capability notes, and a project brief builder
 - Owner: gtkrshnaaa
 - Status: Implemented (v1)
-- Design direction: Swiss editorial agency index with warm paper, black rules, electric cobalt, acid lime, Archivo 900, and Instrument Serif accents
+- Design direction: Editorial agency with warm paper, ink black, ember accent, Archivo display, Instrument Serif italic, and IBM Plex Mono labels
 
 ## 1. Product Summary
 Studio Common is a design stock branding agency site. It presents six case studies with discipline filters, detailed capability notes, a studio profile, and a step-free project brief builder that assembles scope, investment, and timeline into a saved enquiry.
@@ -24,7 +24,7 @@ Studio Common is a design stock branding agency site. It presents six case studi
 Founders, marketing leads, and product teams at growing consumer and technology companies looking for an independent branding partner.
 
 ## 5. Brand and Visual Direction
-A sharp, print-inspired agency index: oversized Archivo headlines, numbered work rows, black rules with zero rounded cards, mono annotations, cobalt and lime signal blocks, and an editorial serif for pull quotes. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
+A refined portfolio-led agency system with generous whitespace, hairline rules, soft ambient card shadows, understated 8px controls, and neutral image frames ready for real case photography. Clean index rows and editorial case studies replace the acid-lime poster treatment. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
 
 ## 6. Routes and Information Architecture
 | Route | Purpose |
