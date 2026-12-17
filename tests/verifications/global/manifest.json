@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-17T11:41:07.587799Z",
+  "updated_at": "2026-12-17T12:08:56.272054Z",
   "project": "Studio Common Branding Agency",
   "packages": [
     {
       "id": "task-002-studio-common",
       "path": "tasks/task-002-studio-common",
-      "revision": 2,
+      "revision": 3,
       "score": 100,
       "evidence": "11/11",
-      "seal": "374dab82a6ba964dbc835d12c843336f772ccd5ed48852464b500b61fdd4adda"
+      "seal": "81fa4481a3764c6a7e9f93bcc7f8a52b5095904c39d43e450ccc7f7028595a26"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 10,
     "accessibility_violations": 0
   },
-  "seal": "aa0d111786545a505d0de572d4439c38cc68ca16d2f33587944d368eba1f3a8e"
+  "seal": "e4e6090d299dbb2d79fec6afa7ab8af2c7e172889daf33d53153c4b0f48ee79e"
 }
