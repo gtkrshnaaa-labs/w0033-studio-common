@@ -1,7 +1,7 @@
 {
   "project": "w0033-studio-common",
   "designSystem": "default-monochrome-light",
-  "generatedAt": "2027-01-01T11:34:09.424Z",
+  "generatedAt": "2027-01-01T12:30:09.318Z",
   "screenshots": [
     {
       "id": "01",
@@ -14,8 +14,8 @@
       "id": "02",
       "file": "screenshots/w0033-studio-common/02-home-full-desktop.jpg",
       "label": "Home Full Page (Desktop)",
-      "bytes": 319813,
-      "sha256": "54c6d63e23cf2cf36840a04b148684d3839b696822d1a015658fd9767f5187fd"
+      "bytes": 325569,
+      "sha256": "6536db8c31e58857e8da0653f20880312572f8963da4ce94f53ed7ab51ffc186"
     },
     {
       "id": "03",
