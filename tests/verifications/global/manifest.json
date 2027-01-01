@@ -1,26 +1,36 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-17T12:08:56.272054Z",
-  "project": "Studio Common Branding Agency",
-  "packages": [
+  "project": "w0033-studio-common",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T11:34:09.424Z",
+  "screenshots": [
     {
-      "id": "task-002-studio-common",
-      "path": "tasks/task-002-studio-common",
-      "revision": 3,
-      "score": 100,
-      "evidence": "11/11",
-      "seal": "81fa4481a3764c6a7e9f93bcc7f8a52b5095904c39d43e450ccc7f7028595a26"
+      "id": "01",
+      "file": "screenshots/w0033-studio-common/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 89132,
+      "sha256": "13a76f48916e86779e14ded290fa3e88ba4664afabf20b8ca7c3afe6f9cfaeda"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0033-studio-common/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 319813,
+      "sha256": "54c6d63e23cf2cf36840a04b148684d3839b696822d1a015658fd9767f5187fd"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0033-studio-common/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 48729,
+      "sha256": "27fabee94ff61426575992cbbf14d8f8366b46ee65035c1542c79b9c2d2c1826"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0033-studio-common/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 233952,
+      "sha256": "5d8891615a835aac940165906d0dbc1a22a46d3ed0bd129a8e195798dc4aa6a1"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 11,
-    "tests_passed": 10,
-    "tests_total": 10,
-    "accessibility_violations": 0
-  },
-  "seal": "e4e6090d299dbb2d79fec6afa7ab8af2c7e172889daf33d53153c4b0f48ee79e"
+  "browserErrors": []
 }
